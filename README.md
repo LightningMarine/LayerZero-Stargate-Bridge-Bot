@@ -30,4 +30,4 @@ Get the latest version of the bot, check out release notes, and access updates d
 👉 **[Download from Releases](../../releases)**
 
 *Don't forget to use your free 7-day trial key provided at the top of this document to activate your software upon first launch.*
-    
+     
